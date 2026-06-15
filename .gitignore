@@ -1,0 +1,18 @@
+CLAUDE.md
+report_v3.pdf
+report_v3.tex
+IERG4160_Project(1).ipynb
+
+# Root-level PNG duplicates (canonical copies live in figures/)
+/task1a_epoch_accuracy.png
+/task1b_batchsize.png
+/task1c_channels.png
+/task1c_lr.png
+/task2_denoising.png
+/task2_loss.png
+/task3_scratch_cnn.png
+/task4_transformer.png
+
+# Duplicate figures with (1) suffix
+figures/task1d_asset_images(1).png
+figures/task4_transformer(1).png
